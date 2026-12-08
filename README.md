@@ -191,7 +191,7 @@ cargo run --bin uniffi-bindgen -- generate --library target\debug\crypto_core.dl
 
 `crypto_core`가 만든 **wire 문자열**을 인터넷 없이 폰↔폰 전달한다. 자세한 설계는 [`docs/TRANSPORT.md`](docs/TRANSPORT.md).
 
-- **채널 = 주파수 선택**: `prx917.chN`(Android) / `prx917-chN`(iOS) 식별자로 전환
+- **채널 = 앱의 논리 통신망 선택**: `prx917.chN`(Android) / `prx917-chN`(iOS) 서비스 식별자로 전환합니다. 이 조작은 실제 무선 주파수를 설정하거나 LoRa 장치를 제어하는 기능이 아닙니다.
 - **프레임 태그**: `K`(프리키) · `P`(PreKey wire) · `N`(일반 wire)
 - 전송 경로가 도청돼도 내용은 Double Ratchet로 보호 — 전송 계층은 바이트 왕복만 담당
 
